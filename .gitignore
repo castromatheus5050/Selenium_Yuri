@@ -1,0 +1,5 @@
+/.venv
+/cookies
+/cookies.json
+/extracted_hands.json
+/__pycache__

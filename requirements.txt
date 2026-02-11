@@ -1,0 +1,5 @@
+webdriver-manager
+webdriver_manager
+driver_manager
+beautifulsoup4
+pathlib
